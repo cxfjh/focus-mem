@@ -1,0 +1,88 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <!-- 基础配置 -->
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+        <!-- 项目标识 -->
+        <AssemblyName>fm</AssemblyName>
+        <RootNamespace>FocusMem</RootNamespace>
+        <Authors>cxfjh</Authors>
+        <Company>2449579731@qq.com</Company>
+        <Copyright>Copyright © 2025 2449579731@qq.com cxfjh. All rights reserved.</Copyright>
+        <Version>0.1.0</Version>
+        <AssemblyVersion>0.1.0.0</AssemblyVersion>
+        <FileVersion>0.1.0.0</FileVersion>
+        <NeutralLanguage>zh-CN</NeutralLanguage>
+        <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+
+        <!-- AOT 编译 -->
+        <PublishAot>true</PublishAot>
+        <PublishAotStripSymbols>true</PublishAotStripSymbols>
+        <PublishAotUseCompilerGeneratedHelpers>true</PublishAotUseCompilerGeneratedHelpers>
+        <EnableLLVM>true</EnableLLVM>
+        <IlcOptimizationPreference>Size</IlcOptimizationPreference>
+        <IlcFoldIdenticalMethods>true</IlcFoldIdenticalMethods>
+        <IlcGenerateMetadataLog>false</IlcGenerateMetadataLog>
+        <IlcGenerateStackTraceData>false</IlcGenerateStackTraceData>
+
+        <!-- 裁剪优化 -->
+        <PublishTrimmed>true</PublishTrimmed>
+        <TrimMode>full</TrimMode>
+        <TrimUnusedDependencies>true</TrimUnusedDependencies>
+        <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+
+        <!-- 全球化优化 -->
+        <InvariantGlobalization>true</InvariantGlobalization>
+        <InvariantTimezone>true</InvariantTimezone>
+
+        <!-- 代码生成优化 -->
+        <Optimize>true</Optimize>
+        <OptimizeForSize>true</OptimizeForSize>
+        <TieredCompilation>false</TieredCompilation>
+        <TieredCompilationQuickJit>false</TieredCompilationQuickJit>
+        <TieredCompilationQuickJitForLoops>false</TieredCompilationQuickJitForLoops>
+        <ReadyToRun>false</ReadyToRun>
+
+        <!-- 运行时优化 -->
+        <ServerGarbageCollection>true</ServerGarbageCollection>
+        <ConcurrentGarbageCollection>true</ConcurrentGarbageCollection>
+        <RetainVMGarbageCollection>false</RetainVMGarbageCollection>
+
+        <!-- 禁用调试设置 -->
+        <DebugType>none</DebugType>
+        <DebugSymbols>false</DebugSymbols>
+        <DebuggerSupport>false</DebuggerSupport>
+        <EnableUnsafeBinaryFormatterSerialization>false</EnableUnsafeBinaryFormatterSerialization>
+        <EnableUnsafeUTF7Encoding>false</EnableUnsafeUTF7Encoding>
+        <EventSourceSupport>false</EventSourceSupport>
+        <UseSystemResourceKeys>true</UseSystemResourceKeys>
+
+        <!-- 元数据优化 -->
+        <MetadataUpdaterSupport>false</MetadataUpdaterSupport>
+        <EnableConfigurationBindingGenerator>false</EnableConfigurationBindingGenerator>
+
+        <!-- 单文件部署 -->
+        <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+        <SelfContained>true</SelfContained>
+        <PublishSingleFile>true</PublishSingleFile>
+        <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+        <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+
+        <!-- Windows 特定 -->
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <ApplicationIcon>app.ico</ApplicationIcon>
+
+        <!-- 链接器优化 -->
+        <StripSymbols>true</StripSymbols>
+        <DefaultItemExcludes>$(DefaultItemExcludes);**\*.pdb</DefaultItemExcludes>
+    </PropertyGroup>
+
+    <!-- 禁用不必要的警告 -->
+    <PropertyGroup>
+        <NoWarn>$(NoWarn);IL2026;IL2104;IL2111</NoWarn>
+    </PropertyGroup>
+</Project>
