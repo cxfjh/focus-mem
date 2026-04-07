@@ -46,7 +46,7 @@ fm.exe -i 5 -m 10
 2. 解压下载的文件
 3. 运行 `fm.exe`
 
-### 从源码构建
+### 从源代码构建 (运行需管理员权限)
 
 ```bash
 # 克隆仓库
@@ -55,7 +55,7 @@ cd focus-mem
 dotnet restore
 
 # 构建项目
-dotnet build -c Release
+dotnet restore
 ```
 
 ## 贡献
